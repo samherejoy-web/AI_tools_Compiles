@@ -1,0 +1,12 @@
+**Video GAME ultimate Repositories**
+  - https://github.com/OpenDCAI/GameFactory-3A           A comprehensive open-source 3A game-generation skill and asset framework.
+  - https://github.com/zeux/meshoptimizer                Mesh optimization library that makes meshes smaller and faster to render
+  - https://github.com/recastnavigation/recastnavigation Industry-standard navigation-mesh toolset for games
+  - https://github.com/guillaumeblanc/ozz-animation      Open source c++ skeletal animation library and toolset
+  - https://github.com/jrouwe/JoltPhysics                A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications.
+  - https://github.com/TokisanGames/Terrain3D            A high performance, editable terrain system for Godot 4.
+  - https://github.com/chongdashu/unreal-mcp             Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP
+  - https://github.com/hi-godot/godot-ai                 Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.
+  - https://github.com/scenario-labs/skills              Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+  - https://github.com/IvanMurzak/Unity-MCP              AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.
+  - 
