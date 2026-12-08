@@ -8,5 +8,6 @@
   - https://github.com/chongdashu/unreal-mcp             Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP
   - https://github.com/hi-godot/godot-ai                 Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.
   - https://github.com/scenario-labs/skills              Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
-  - https://github.com/IvanMurzak/Unity-MCP              AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.
+  - https://github.com/IvanMurzak/Unity-MCP              AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.    
+  - https://github.com/JamesDimachkie/make-the-film      Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief
   - 
